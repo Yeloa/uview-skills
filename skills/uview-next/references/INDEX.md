@@ -1,0 +1,144 @@
+# uview-next 文档索引
+
+本索引覆盖组件、指南与工具函数文档。检索时先按分类定位文件，再用 Grep 查找属性名、事件名或关键词。
+
+## 组件（103）
+
+- [ActionSheet 操作菜单](components/actionSheet.md) — `components/actionSheet.md`
+- [Album 相册](components/album.md) — `components/album.md`
+- [Alert 警告提示](components/alert.md) — `components/alert.md`
+- [Amount 金融数字](components/amount.md) — `components/amount.md`
+- [Avatar 头像](components/avatar.md) — `components/avatar.md`
+- [BackTop 返回顶部](components/backTop.md) — `components/backTop.md`
+- [Badge 徽标数](components/badge.md) — `components/badge.md`
+- [Barcode 条形码](components/barcode.md) — `components/barcode.md`
+- [Button 按钮](components/button.md) — `components/button.md`
+- [Calendar 日历](components/calendar.md) — `components/calendar.md`
+- [Canvas 画布](components/canvas.md) — `components/canvas.md`
+- [Card 卡片](components/card.md) — `components/card.md`
+- [Cascader 级联选择器](components/cascader.md) — `components/cascader.md`
+- [CascaderPicker 级联选择器](components/cascaderPicker.md) — `components/cascaderPicker.md`
+- [Cell 单元格](components/cell.md) — `components/cell.md`
+- [Checkbox 复选框](components/checkbox.md) — `components/checkbox.md`
+- [CircleProgress 圆形进度条](components/circleProgress.md) — `components/circleProgress.md`
+- [Code 验证码输入框，请使用CodeTimer](components/code.md) — `components/code.md`
+- [CodeInput 验证码输入](components/codeInput.md) — `components/codeInput.md`
+- [Collapse 折叠面板](components/collapse.md) — `components/collapse.md`
+- [Color 色彩](components/color.md) — `components/color.md`
+- [ColorPicker 颜色选择器](components/colorPicker.md) — `components/colorPicker.md`
+- [内置样式](components/common.md) — `components/common.md`
+- [CountDown 倒计时](components/countDown.md) — `components/countDown.md`
+- [CountTo 数字滚动](components/countTo.md) — `components/countTo.md`
+- [cropper](components/cropper.md) — `components/cropper.md`
+- [Curtain 幕帘](components/curtain.md) — `components/curtain.md`
+- [暗黑模式](components/darkMode.md) — `components/darkMode.md`
+- [DateStrip 日期横条](components/dateStrip.md) — `components/dateStrip.md`
+- [DatetimePicker 选择器](components/datetimePicker.md) — `components/datetimePicker.md`
+- [Divider 分割线](components/divider.md) — `components/divider.md`
+- [下载安装方式配置](components/downloadSetting.md) — `components/downloadSetting.md`
+- [Draggable 拖拽排序](components/draggable.md) — `components/draggable.md`
+- [Dropdown 下拉菜单](components/dropdown.md) — `components/dropdown.md`
+- [Ellipsis 文本省略](components/ellipsis.md) — `components/ellipsis.md`
+- [Empty 内容为空](components/empty.md) — `components/empty.md`
+- [Fab 悬浮按钮](components/fab.md) — `components/fab.md`
+- [FloatPanel 浮动面板](components/floatPanel.md) — `components/floatPanel.md`
+- [Form 表单](components/form.md) — `components/form.md`
+- [Gap 间隔槽](components/gap.md) — `components/gap.md`
+- [Grid 宫格布局](components/grid.md) — `components/grid.md`
+- [国际化](components/i18n.md) — `components/i18n.md`
+- [Icon 图标](components/icon.md) — `components/icon.md`
+- [Image 图片](components/image.md) — `components/image.md`
+- [IndexList 索引列表](components/indexList.md) — `components/indexList.md`
+- [Input 输入框](components/input.md) — `components/input.md`
+- [Keyboard 键盘](components/keyboard.md) — `components/keyboard.md`
+- [Layout 布局](components/layout.md) — `components/layout.md`
+- [Line 线条](components/line.md) — `components/line.md`
+- [LineProgress 线形进度条](components/lineProgress.md) — `components/lineProgress.md`
+- [Link 超链接](components/link.md) — `components/link.md`
+- [LoadMore 加载更多](components/loadMore.md) — `components/loadMore.md`
+- [Loading 加载动画](components/loadingIcon.md) — `components/loadingIcon.md`
+- [LoadingPage 加载页](components/loadingPage.md) — `components/loadingPage.md`
+- [Modal 模态框](components/modal.md) — `components/modal.md`
+- [Navbar 自定义导航栏](components/navbar.md) — `components/navbar.md`
+- [NoNetwork 无网络提示](components/noNetwork.md) — `components/noNetwork.md`
+- [NoticeBar 滚动通知](components/noticeBar.md) — `components/noticeBar.md`
+- [Notify 消息提示](components/notify.md) — `components/notify.md`
+- [NumberBox 步进器](components/numberBox.md) — `components/numberBox.md`
+- [Overlay 遮罩层](components/overlay.md) — `components/overlay.md`
+- [Overview 组件总览](components/overview.md) — `components/overview.md`
+- [Page 页面容器](components/page.md) — `components/page.md`
+- [Pagination 分页](components/pagination.md) — `components/pagination.md`
+- [Picker 选择器](components/picker.md) — `components/picker.md`
+- [PickerView 滚动选择](components/pickerView.md) — `components/pickerView.md`
+- [Popover 气泡提示](components/popover.md) — `components/popover.md`
+- [Popup 弹出层](components/popup.md) — `components/popup.md`
+- [Qrcode 二维码](components/qrcode.md) — `components/qrcode.md`
+- [Radio 单选框](components/radio.md) — `components/radio.md`
+- [Rate 评分](components/rate.md) — `components/rate.md`
+- [ReadMore 展开阅读更多](components/readMore.md) — `components/readMore.md`
+- [资源下载](components/resource.md) — `components/resource.md`
+- [safeAreaInset](components/safeAreaInset.md) — `components/safeAreaInset.md`
+- [SafeBottom 底部安全区](components/safeBottom.md) — `components/safeBottom.md`
+- [ScrollList 横向滚动列表](components/scrollList.md) — `components/scrollList.md`
+- [Search 搜索](components/search.md) — `components/search.md`
+- [Segmented 分段器](components/segmented.md) — `components/segmented.md`
+- [Select 下拉列表](components/select.md) — `components/select.md`
+- [Sidebar 侧边栏](components/sidebar.md) — `components/sidebar.md`
+- [Signature 签名组件](components/signature.md) — `components/signature.md`
+- [Skeleton 骨架屏](components/skeleton.md) — `components/skeleton.md`
+- [Slider 滑动选择器](components/slider.md) — `components/slider.md`
+- [SliderButton 滑动按钮](components/sliderButton.md) — `components/sliderButton.md`
+- [Steps 步骤条](components/steps.md) — `components/steps.md`
+- [Sticky 粘性定位](components/sticky.md) — `components/sticky.md`
+- [SwipeAction 滑动单元格](components/swipeAction.md) — `components/swipeAction.md`
+- [Swiper 轮播图](components/swiper.md) — `components/swiper.md`
+- [Switch 开关选择器](components/switch.md) — `components/switch.md`
+- [Tabbar 底部导航栏](components/tabbar.md) — `components/tabbar.md`
+- [Table 表格](components/table.md) — `components/table.md`
+- [Tabs 标签](components/tabs.md) — `components/tabs.md`
+- [Tag 标签](components/tag.md) — `components/tag.md`
+- [模板下载](components/template.md) — `components/template.md`
+- [Text 文本](components/text.md) — `components/text.md`
+- [Textarea 文本域](components/textarea.md) — `components/textarea.md`
+- [TimeFormat 时间格式化](components/timeFormat.md) — `components/timeFormat.md`
+- [Toast 消息提示](components/toast.md) — `components/toast.md`
+- [Toolbar 工具条](components/toolbar.md) — `components/toolbar.md`
+- [Transition 动画](components/transition.md) — `components/transition.md`
+- [Upload 上传](components/upload.md) — `components/upload.md`
+- [Waterfall 瀑布流](components/waterfall.md) — `components/waterfall.md`
+- [Watermark 水印](components/watermark.md) — `components/watermark.md`
+
+## 指南（8）
+
+- [加QQ群](guide/addQQGroup.md) — `guide/addQQGroup.md`
+- [更新日志](guide/changelog.md) — `guide/changelog.md`
+- [安装](guide/install.md) — `guide/install.md`
+- [LLMs](guide/llms.md) — `guide/llms.md`
+- [快速上手](guide/quickstart.md) — `guide/quickstart.md`
+- [Skills](guide/skills.md) — `guide/skills.md`
+- [赞助](guide/sponsor.md) — `guide/sponsor.md`
+- [自定义主题](guide/theme.md) — `guide/theme.md`
+
+## 工具函数与 composables（21）
+
+- [addUnit 添加单位](tools/addUnit.md) — `tools/addUnit.md`
+- [buildQuery 构建查询字符串](tools/buildQuery.md) — `tools/buildQuery.md`
+- [dayjs 日期格式化](tools/dayjs.md) — `tools/dayjs.md`
+- [debounce 防抖与节流](tools/debounce.md) — `tools/debounce.md`
+- [formatRelativeTime 相对时间](tools/formatRelativeTime.md) — `tools/formatRelativeTime.md`
+- [getClientRect 获取元素位置与尺寸](tools/getClientRect.md) — `tools/getClientRect.md`
+- [getPx 单位转换](tools/getPx.md) — `tools/getPx.md`
+- [getSystemInfo 系统信息获取](tools/getSystemInfo.md) — `tools/getSystemInfo.md`
+- [Http 请求](tools/http.md) — `tools/http.md`
+- [类型检查](tools/is-check.md) — `tools/is-check.md`
+- [numberToChinese 数字转中文大写](tools/numberToChinese.md) — `tools/numberToChinese.md`
+- [openPage 页面跳转](tools/openPage.md) — `tools/openPage.md`
+- [random 随机数生成](tools/random.md) — `tools/random.md`
+- [range 数值范围限制](tools/range.md) — `tools/range.md`
+- [sleep 延迟函数](tools/sleep.md) — `tools/sleep.md`
+- [toNumber 数字转换](tools/toNumber.md) — `tools/toNumber.md`
+- [trim 去除空格](tools/trim.md) — `tools/trim.md`
+- [useCountDown - 倒计时](tools/useCountDown.md) — `tools/useCountDown.md`
+- [useTouch - 触摸手势](tools/useTouch.md) — `tools/useTouch.md`
+- [useUpload - 文件上传组合式函数](tools/useUpload.md) — `tools/useUpload.md`
+- [uuid 全局唯一标识符](tools/uuid.md) — `tools/uuid.md`
